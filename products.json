@@ -1,0 +1,1784 @@
+[
+  {
+    "id": 1,
+    "title": "Men's Classic Sneakers",
+    "price": 2499,
+    "description": "Comfortable everyday sneakers with breathable mesh upper and cushioned sole.",
+    "category": {
+      "id": 10,
+      "name": "Footwear",
+      "slug": "footwear"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 17,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Women's Running Shoes",
+    "price": 3199,
+    "description": "Lightweight running shoes designed for daily training and long-distance comfort.",
+    "category": {
+      "id": 10,
+      "name": "Footwear",
+      "slug": "footwear"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 24,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Men's Leather Loafers",
+    "price": 2899,
+    "description": "Premium leather loafers with cushioned insole, perfect for formal wear.",
+    "category": {
+      "id": 10,
+      "name": "Footwear",
+      "slug": "footwear"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 31,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Women's Canvas Sneakers",
+    "price": 1499,
+    "description": "Casual canvas sneakers available in multiple colors for everyday comfort.",
+    "category": {
+      "id": 10,
+      "name": "Footwear",
+      "slug": "footwear"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 38,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Men's Sports Sandals",
+    "price": 999,
+    "description": "Durable sports sandals with adjustable straps, great for outdoor activities.",
+    "category": {
+      "id": 10,
+      "name": "Footwear",
+      "slug": "footwear"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 45,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "title": "Women's Heeled Sandals",
+    "price": 1799,
+    "description": "Elegant block-heel sandals suitable for parties and evening wear.",
+    "category": {
+      "id": 10,
+      "name": "Footwear",
+      "slug": "footwear"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 52,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "title": "Men's Cotton T-Shirt",
+    "price": 599,
+    "description": "Soft, breathable cotton t-shirt available in multiple colors. Perfect for everyday wear.",
+    "category": {
+      "id": 1,
+      "name": "Men's Fashion",
+      "slug": "mens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 59,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "title": "Men's Denim Jacket",
+    "price": 2199,
+    "description": "Classic denim jacket with a slim fit, ideal for layering in any season.",
+    "category": {
+      "id": 1,
+      "name": "Men's Fashion",
+      "slug": "mens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 66,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "title": "Men's Formal Shirt",
+    "price": 999,
+    "description": "Slim-fit formal shirt made from wrinkle-resistant fabric, office ready.",
+    "category": {
+      "id": 1,
+      "name": "Men's Fashion",
+      "slug": "mens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 73,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "title": "Men's Chino Pants",
+    "price": 1299,
+    "description": "Comfortable stretch chino pants suitable for both casual and semi-formal looks.",
+    "category": {
+      "id": 1,
+      "name": "Men's Fashion",
+      "slug": "mens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 80,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 11,
+    "title": "Men's Hooded Sweatshirt",
+    "price": 1399,
+    "description": "Warm fleece-lined hoodie with kangaroo pocket, perfect for cool weather.",
+    "category": {
+      "id": 1,
+      "name": "Men's Fashion",
+      "slug": "mens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 87,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 12,
+    "title": "Men's Formal Blazer",
+    "price": 3499,
+    "description": "Tailored formal blazer for business meetings and special occasions.",
+    "category": {
+      "id": 1,
+      "name": "Men's Fashion",
+      "slug": "mens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 94,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "title": "Women's Floral Dress",
+    "price": 1899,
+    "description": "Flowy floral dress, perfect for summer outings and casual occasions.",
+    "category": {
+      "id": 2,
+      "name": "Women's Fashion",
+      "slug": "womens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 11,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "title": "Women's Denim Jeans",
+    "price": 1599,
+    "description": "High-rise skinny denim jeans with stretch fabric for all-day comfort.",
+    "category": {
+      "id": 2,
+      "name": "Women's Fashion",
+      "slug": "womens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 18,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "title": "Women's Casual Blazer",
+    "price": 2499,
+    "description": "Tailored blazer that pairs well with both casual and office outfits.",
+    "category": {
+      "id": 2,
+      "name": "Women's Fashion",
+      "slug": "womens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1551803091-e20673f15770?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 25,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 16,
+    "title": "Women's Silk Scarf",
+    "price": 599,
+    "description": "Lightweight printed silk scarf to elevate any outfit.",
+    "category": {
+      "id": 2,
+      "name": "Women's Fashion",
+      "slug": "womens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 32,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 17,
+    "title": "Women's Crop Top",
+    "price": 799,
+    "description": "Trendy ribbed crop top, perfect for layering or standalone wear.",
+    "category": {
+      "id": 2,
+      "name": "Women's Fashion",
+      "slug": "womens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 39,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 18,
+    "title": "Women's Maxi Skirt",
+    "price": 1399,
+    "description": "Flowy maxi skirt with elastic waistband, ideal for summer days.",
+    "category": {
+      "id": 2,
+      "name": "Women's Fashion",
+      "slug": "womens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 46,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 19,
+    "title": "Wireless Bluetooth Headphones",
+    "price": 2999,
+    "description": "Over-ear wireless headphones with active noise cancellation and 30-hour battery life.",
+    "category": {
+      "id": 3,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 53,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 20,
+    "title": "Smart Fitness Band",
+    "price": 1799,
+    "description": "Fitness tracker with heart rate monitor, sleep tracking, and 7-day battery.",
+    "category": {
+      "id": 3,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 60,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 21,
+    "title": "Portable Bluetooth Speaker",
+    "price": 1499,
+    "description": "Compact waterproof speaker with deep bass and 12-hour playtime.",
+    "category": {
+      "id": 3,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 67,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 22,
+    "title": "Wireless Charging Pad",
+    "price": 799,
+    "description": "Fast wireless charging pad compatible with all Qi-enabled devices.",
+    "category": {
+      "id": 3,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1591290619762-d2f6a3a17b1e?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 74,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 23,
+    "title": "Smart LED TV 43-inch",
+    "price": 24999,
+    "description": "Full HD smart TV with built-in streaming apps and voice remote.",
+    "category": {
+      "id": 3,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 81,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 24,
+    "title": "True Wireless Earbuds",
+    "price": 1999,
+    "description": "Compact earbuds with touch controls and 24-hour total battery life.",
+    "category": {
+      "id": 3,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 88,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 25,
+    "title": "Smartphone 128GB",
+    "price": 18999,
+    "description": "6.5-inch display smartphone with triple camera setup and fast charging.",
+    "category": {
+      "id": 4,
+      "name": "Smartphones",
+      "slug": "smartphones"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 95,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 26,
+    "title": "Smartphone 256GB Pro",
+    "price": 27999,
+    "description": "Flagship smartphone with 256GB storage, AMOLED display, and 5G support.",
+    "category": {
+      "id": 4,
+      "name": "Smartphones",
+      "slug": "smartphones"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 12,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 27,
+    "title": "Budget Smartphone 64GB",
+    "price": 9999,
+    "description": "Reliable entry-level smartphone with a large battery and dual camera.",
+    "category": {
+      "id": 4,
+      "name": "Smartphones",
+      "slug": "smartphones"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1601972602288-3be527b4f18a?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 19,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 28,
+    "title": "Smartphone Cover Case",
+    "price": 299,
+    "description": "Shock-absorbent transparent case with raised edges for screen protection.",
+    "category": {
+      "id": 4,
+      "name": "Smartphones",
+      "slug": "smartphones"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 26,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 29,
+    "title": "15-inch Laptop",
+    "price": 45999,
+    "description": "Slim and lightweight laptop with 8GB RAM, 512GB SSD, ideal for work and study.",
+    "category": {
+      "id": 5,
+      "name": "Laptops & Computers",
+      "slug": "laptops-computers"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 33,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 30,
+    "title": "Gaming Laptop 16GB",
+    "price": 78999,
+    "description": "High-performance gaming laptop with dedicated graphics and RGB keyboard.",
+    "category": {
+      "id": 5,
+      "name": "Laptops & Computers",
+      "slug": "laptops-computers"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 40,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 31,
+    "title": "Wireless Mouse",
+    "price": 599,
+    "description": "Ergonomic wireless mouse with adjustable DPI and silent clicks.",
+    "category": {
+      "id": 5,
+      "name": "Laptops & Computers",
+      "slug": "laptops-computers"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 47,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 32,
+    "title": "Mechanical Keyboard",
+    "price": 2299,
+    "description": "RGB backlit mechanical keyboard with tactile switches for gaming and typing.",
+    "category": {
+      "id": 5,
+      "name": "Laptops & Computers",
+      "slug": "laptops-computers"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 54,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 33,
+    "title": "27-inch Monitor",
+    "price": 16999,
+    "description": "QHD monitor with 144Hz refresh rate, ideal for gaming and productivity.",
+    "category": {
+      "id": 5,
+      "name": "Laptops & Computers",
+      "slug": "laptops-computers"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 61,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 34,
+    "title": "External SSD 1TB",
+    "price": 6499,
+    "description": "Portable solid-state drive with USB-C, transfer speeds up to 1050MB/s.",
+    "category": {
+      "id": 5,
+      "name": "Laptops & Computers",
+      "slug": "laptops-computers"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 68,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 35,
+    "title": "Wooden Coffee Table",
+    "price": 5499,
+    "description": "Solid wood coffee table with a minimalist design, perfect for living rooms.",
+    "category": {
+      "id": 6,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 75,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 36,
+    "title": "3-Seater Fabric Sofa",
+    "price": 24999,
+    "description": "Comfortable 3-seater sofa with soft fabric upholstery and wooden legs.",
+    "category": {
+      "id": 6,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 82,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 37,
+    "title": "Bookshelf 5-Tier",
+    "price": 3299,
+    "description": "Modern 5-tier bookshelf with a sturdy frame, great for home or office.",
+    "category": {
+      "id": 6,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 89,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 38,
+    "title": "Study Desk with Drawer",
+    "price": 4199,
+    "description": "Compact study desk with a built-in drawer, ideal for small spaces.",
+    "category": {
+      "id": 6,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 96,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 39,
+    "title": "Wardrobe 3-Door",
+    "price": 14999,
+    "description": "Spacious 3-door wardrobe with hanging space and shelves.",
+    "category": {
+      "id": 6,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 13,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 40,
+    "title": "Recliner Chair",
+    "price": 11999,
+    "description": "Plush single-seat recliner with footrest, perfect for relaxation.",
+    "category": {
+      "id": 6,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 20,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 41,
+    "title": "Ceramic Vase Set",
+    "price": 899,
+    "description": "Set of 3 handcrafted ceramic vases to elevate your home decor.",
+    "category": {
+      "id": 7,
+      "name": "Home Decor",
+      "slug": "home-decor"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 27,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 42,
+    "title": "Wall Art Canvas Set",
+    "price": 1299,
+    "description": "Set of 3 abstract canvas wall art pieces for living room decor.",
+    "category": {
+      "id": 7,
+      "name": "Home Decor",
+      "slug": "home-decor"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 34,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 43,
+    "title": "Scented Candle Set",
+    "price": 699,
+    "description": "Set of 4 aromatherapy candles in lavender, vanilla, and citrus scents.",
+    "category": {
+      "id": 7,
+      "name": "Home Decor",
+      "slug": "home-decor"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b8?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 41,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 44,
+    "title": "Decorative Throw Pillow Set",
+    "price": 899,
+    "description": "Set of 2 soft throw pillows with removable covers in earthy tones.",
+    "category": {
+      "id": 7,
+      "name": "Home Decor",
+      "slug": "home-decor"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 48,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 45,
+    "title": "Wall Clock Modern",
+    "price": 799,
+    "description": "Minimalist wooden wall clock with silent sweep movement.",
+    "category": {
+      "id": 7,
+      "name": "Home Decor",
+      "slug": "home-decor"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 55,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 46,
+    "title": "Non-Stick Cookware Set",
+    "price": 2199,
+    "description": "5-piece non-stick cookware set, dishwasher safe and induction compatible.",
+    "category": {
+      "id": 8,
+      "name": "Kitchen & Dining",
+      "slug": "kitchen-dining"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1584990347449-39b27a4c2b1d?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 62,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 47,
+    "title": "Stainless Steel Cutlery Set",
+    "price": 1199,
+    "description": "24-piece stainless steel cutlery set with elegant matte finish.",
+    "category": {
+      "id": 8,
+      "name": "Kitchen & Dining",
+      "slug": "kitchen-dining"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1589365278144-c9e705f843ba?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 69,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 48,
+    "title": "Electric Kettle 1.5L",
+    "price": 999,
+    "description": "Fast-boiling electric kettle with auto shut-off and cordless base.",
+    "category": {
+      "id": 8,
+      "name": "Kitchen & Dining",
+      "slug": "kitchen-dining"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 76,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 49,
+    "title": "Dinner Plate Set",
+    "price": 1499,
+    "description": "Set of 6 ceramic dinner plates with modern minimalist design.",
+    "category": {
+      "id": 8,
+      "name": "Kitchen & Dining",
+      "slug": "kitchen-dining"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1603199506016-b9a594b593c0?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 83,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 50,
+    "title": "Glass Storage Jars Set",
+    "price": 799,
+    "description": "Set of 4 airtight glass jars for kitchen pantry organization.",
+    "category": {
+      "id": 8,
+      "name": "Kitchen & Dining",
+      "slug": "kitchen-dining"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1567306301408-9b74779a11af?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 90,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 51,
+    "title": "Adjustable Dumbbells Set",
+    "price": 3499,
+    "description": "Pair of adjustable dumbbells, 5-25kg range, ideal for home workouts.",
+    "category": {
+      "id": 9,
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 97,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 52,
+    "title": "Yoga Mat Premium",
+    "price": 899,
+    "description": "Non-slip extra-thick yoga mat with carrying strap, eco-friendly material.",
+    "category": {
+      "id": 9,
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 14,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 53,
+    "title": "Resistance Bands Set",
+    "price": 599,
+    "description": "Set of 5 resistance bands with varying tension levels for strength training.",
+    "category": {
+      "id": 9,
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 21,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 54,
+    "title": "Football Size 5",
+    "price": 899,
+    "description": "Match-quality football with durable synthetic leather construction.",
+    "category": {
+      "id": 9,
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1614632537423-5e1c8ff96e8e?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 28,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 55,
+    "title": "Cricket Bat Kashmir Willow",
+    "price": 1799,
+    "description": "Lightweight Kashmir willow cricket bat suitable for club-level play.",
+    "category": {
+      "id": 9,
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1593766827228-8737b4534aae?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 35,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 56,
+    "title": "Hardcover Notebook Set",
+    "price": 449,
+    "description": "Set of 3 hardcover ruled notebooks, 200 pages each, ideal for journaling.",
+    "category": {
+      "id": 11,
+      "name": "Books & Stationery",
+      "slug": "books-stationery"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 42,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 57,
+    "title": "Premium Gel Pens Set",
+    "price": 299,
+    "description": "Pack of 12 smooth-writing gel pens in assorted colors.",
+    "category": {
+      "id": 11,
+      "name": "Books & Stationery",
+      "slug": "books-stationery"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1583485088034-697b5bd54fff?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 49,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 58,
+    "title": "Desk Organizer Set",
+    "price": 599,
+    "description": "Multi-compartment desk organizer for pens, stationery, and accessories.",
+    "category": {
+      "id": 11,
+      "name": "Books & Stationery",
+      "slug": "books-stationery"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1456735190827-d1262f71b8a3?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 56,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 59,
+    "title": "Sketchbook A4",
+    "price": 349,
+    "description": "150-page sketchbook with thick paper, ideal for drawing and sketching.",
+    "category": {
+      "id": 11,
+      "name": "Books & Stationery",
+      "slug": "books-stationery"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 63,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 60,
+    "title": "Vitamin C Face Serum",
+    "price": 699,
+    "description": "Brightening face serum with vitamin C and hyaluronic acid for glowing skin.",
+    "category": {
+      "id": 12,
+      "name": "Beauty & Skincare",
+      "slug": "beauty-skincare"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 70,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 61,
+    "title": "Moisturizing Face Cream",
+    "price": 549,
+    "description": "Daily moisturizer with SPF 30, lightweight and non-greasy formula.",
+    "category": {
+      "id": 12,
+      "name": "Beauty & Skincare",
+      "slug": "beauty-skincare"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 77,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 62,
+    "title": "Herbal Shampoo 500ml",
+    "price": 399,
+    "description": "Sulfate-free herbal shampoo for nourished, frizz-free hair.",
+    "category": {
+      "id": 12,
+      "name": "Beauty & Skincare",
+      "slug": "beauty-skincare"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 84,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 63,
+    "title": "Matte Lipstick Set",
+    "price": 799,
+    "description": "Set of 4 long-lasting matte lipsticks in versatile shades.",
+    "category": {
+      "id": 12,
+      "name": "Beauty & Skincare",
+      "slug": "beauty-skincare"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 91,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 64,
+    "title": "Stainless Steel Analog Watch",
+    "price": 1599,
+    "description": "Classic analog watch with stainless steel strap and water-resistant case.",
+    "category": {
+      "id": 13,
+      "name": "Watches & Accessories",
+      "slug": "watches-accessories"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 98,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 65,
+    "title": "Leather Wallet for Men",
+    "price": 799,
+    "description": "Genuine leather bifold wallet with multiple card slots and coin pocket.",
+    "category": {
+      "id": 13,
+      "name": "Watches & Accessories",
+      "slug": "watches-accessories"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 15,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 66,
+    "title": "Women's Pearl Necklace",
+    "price": 999,
+    "description": "Elegant faux pearl necklace, perfect for both casual and formal wear.",
+    "category": {
+      "id": 13,
+      "name": "Watches & Accessories",
+      "slug": "watches-accessories"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 22,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 67,
+    "title": "Sunglasses UV Protection",
+    "price": 899,
+    "description": "Polarized sunglasses with UV400 protection and lightweight frame.",
+    "category": {
+      "id": 13,
+      "name": "Watches & Accessories",
+      "slug": "watches-accessories"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 29,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 68,
+    "title": "Travel Backpack 40L",
+    "price": 1799,
+    "description": "Durable water-resistant backpack with laptop compartment, ideal for travel.",
+    "category": {
+      "id": 14,
+      "name": "Bags & Luggage",
+      "slug": "bags-luggage"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 36,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 69,
+    "title": "Hard Shell Trolley Bag",
+    "price": 4499,
+    "description": "24-inch hard shell trolley bag with 360-degree spinner wheels.",
+    "category": {
+      "id": 14,
+      "name": "Bags & Luggage",
+      "slug": "bags-luggage"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 43,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 70,
+    "title": "Women's Tote Handbag",
+    "price": 1599,
+    "description": "Spacious tote handbag with adjustable strap, ideal for daily use.",
+    "category": {
+      "id": 14,
+      "name": "Bags & Luggage",
+      "slug": "bags-luggage"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 50,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 71,
+    "title": "Laptop Sleeve 15-inch",
+    "price": 599,
+    "description": "Padded laptop sleeve with water-resistant exterior fabric.",
+    "category": {
+      "id": 14,
+      "name": "Bags & Luggage",
+      "slug": "bags-luggage"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 57,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 72,
+    "title": "Building Blocks Set",
+    "price": 999,
+    "description": "250-piece colorful building blocks set for creative play, ages 4+.",
+    "category": {
+      "id": 15,
+      "name": "Toys & Games",
+      "slug": "toys-games"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 64,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 73,
+    "title": "Remote Control Car",
+    "price": 1499,
+    "description": "High-speed RC car with rechargeable battery, ideal for kids 6+.",
+    "category": {
+      "id": 15,
+      "name": "Toys & Games",
+      "slug": "toys-games"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 71,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 74,
+    "title": "Puzzle Game 1000 Pieces",
+    "price": 699,
+    "description": "1000-piece jigsaw puzzle featuring a scenic landscape design.",
+    "category": {
+      "id": 15,
+      "name": "Toys & Games",
+      "slug": "toys-games"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1606503153255-59d8b2e4739e?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 78,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 75,
+    "title": "Board Game Family Pack",
+    "price": 899,
+    "description": "Classic family board game suitable for 2-6 players, ages 8+.",
+    "category": {
+      "id": 15,
+      "name": "Toys & Games",
+      "slug": "toys-games"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 85,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 76,
+    "title": "Organic Grocery Combo",
+    "price": 549,
+    "description": "Combo pack of organic rice, pulses, and spices sourced from local farms.",
+    "category": {
+      "id": 16,
+      "name": "Groceries",
+      "slug": "groceries"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1542838132-92c53300491e?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 92,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 77,
+    "title": "Cold Pressed Olive Oil 1L",
+    "price": 699,
+    "description": "Extra virgin cold-pressed olive oil, ideal for cooking and salads.",
+    "category": {
+      "id": 16,
+      "name": "Groceries",
+      "slug": "groceries"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 99,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 78,
+    "title": "Mixed Dry Fruits Pack",
+    "price": 899,
+    "description": "Premium mixed dry fruits pack with almonds, cashews, and raisins.",
+    "category": {
+      "id": 16,
+      "name": "Groceries",
+      "slug": "groceries"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1606923829579-0cb981a83e2e?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 16,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 79,
+    "title": "Digital Blood Pressure Monitor",
+    "price": 1299,
+    "description": "Easy-to-use digital BP monitor with large display and memory function.",
+    "category": {
+      "id": 17,
+      "name": "Health & Wellness",
+      "slug": "health-wellness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 23,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 80,
+    "title": "Pulse Oximeter",
+    "price": 899,
+    "description": "Fingertip pulse oximeter for measuring oxygen saturation and heart rate.",
+    "category": {
+      "id": 17,
+      "name": "Health & Wellness",
+      "slug": "health-wellness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1584432810601-6c7f27d2362b?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 30,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 81,
+    "title": "Multivitamin Tablets",
+    "price": 499,
+    "description": "60-day supply multivitamin tablets for daily nutritional support.",
+    "category": {
+      "id": 17,
+      "name": "Health & Wellness",
+      "slug": "health-wellness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 37,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 82,
+    "title": "Car Phone Mount Holder",
+    "price": 399,
+    "description": "Universal car dashboard phone mount with 360-degree rotation.",
+    "category": {
+      "id": 18,
+      "name": "Automotive",
+      "slug": "automotive"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 44,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 83,
+    "title": "Car Vacuum Cleaner",
+    "price": 1599,
+    "description": "Portable handheld vacuum cleaner for car interiors, 12V powered.",
+    "category": {
+      "id": 18,
+      "name": "Automotive",
+      "slug": "automotive"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 51,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 84,
+    "title": "Microfiber Car Wash Towel",
+    "price": 399,
+    "description": "Pack of 3 ultra-absorbent microfiber towels for car cleaning.",
+    "category": {
+      "id": 18,
+      "name": "Automotive",
+      "slug": "automotive"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 58,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 85,
+    "title": "Mirrorless Digital Camera",
+    "price": 39999,
+    "description": "24MP mirrorless camera with 4K video recording and interchangeable lens mount.",
+    "category": {
+      "id": 19,
+      "name": "Cameras & Photography",
+      "slug": "cameras-photography"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 65,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 86,
+    "title": "Tripod Stand Adjustable",
+    "price": 1299,
+    "description": "Lightweight aluminum tripod with adjustable height for cameras and phones.",
+    "category": {
+      "id": 19,
+      "name": "Cameras & Photography",
+      "slug": "cameras-photography"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1606986628253-05620e9b9d6f?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 72,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 87,
+    "title": "Camera Backpack",
+    "price": 2499,
+    "description": "Padded camera backpack with customizable dividers for gear protection.",
+    "category": {
+      "id": 19,
+      "name": "Cameras & Photography",
+      "slug": "cameras-photography"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 79,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 88,
+    "title": "Acoustic Guitar",
+    "price": 6999,
+    "description": "Full-size acoustic guitar with steel strings and solid spruce top.",
+    "category": {
+      "id": 20,
+      "name": "Musical Instruments",
+      "slug": "musical-instruments"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 86,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 89,
+    "title": "Digital Piano Keyboard",
+    "price": 12999,
+    "description": "61-key digital keyboard with built-in speakers and touch sensitivity.",
+    "category": {
+      "id": 20,
+      "name": "Musical Instruments",
+      "slug": "musical-instruments"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1552422535-c45813c61732?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 93,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 90,
+    "title": "Ukulele Soprano",
+    "price": 1999,
+    "description": "Mahogany soprano ukulele, great for beginners and travel.",
+    "category": {
+      "id": 20,
+      "name": "Musical Instruments",
+      "slug": "musical-instruments"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 10,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 91,
+    "title": "Men's Polo T-Shirt",
+    "price": 799,
+    "description": "Classic pique polo t-shirt with ribbed collar, smart-casual essential.",
+    "category": {
+      "id": 1,
+      "name": "Men's Fashion",
+      "slug": "mens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.9,
+    "stock": 17,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 92,
+    "title": "Women's Office Trousers",
+    "price": 1499,
+    "description": "Slim-fit office trousers with a comfortable stretch waistband.",
+    "category": {
+      "id": 2,
+      "name": "Women's Fashion",
+      "slug": "womens-fashion"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.0,
+    "stock": 24,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 93,
+    "title": "Smartwatch with GPS",
+    "price": 4999,
+    "description": "Smartwatch with built-in GPS, heart rate monitor, and 10-day battery.",
+    "category": {
+      "id": 3,
+      "name": "Electronics",
+      "slug": "electronics"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.1,
+    "stock": 31,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 94,
+    "title": "Tablet 10.4-inch",
+    "price": 21999,
+    "description": "10.4-inch tablet with stylus support, perfect for work and entertainment.",
+    "category": {
+      "id": 5,
+      "name": "Laptops & Computers",
+      "slug": "laptops-computers"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.2,
+    "stock": 38,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 95,
+    "title": "Bean Bag Chair",
+    "price": 2199,
+    "description": "Cozy oversized bean bag with washable cover, great for lounging.",
+    "category": {
+      "id": 6,
+      "name": "Furniture",
+      "slug": "furniture"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1591088398332-8a7791972843?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.3,
+    "stock": 45,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 96,
+    "title": "Table Lamp Modern",
+    "price": 999,
+    "description": "Minimalist bedside table lamp with warm LED light and fabric shade.",
+    "category": {
+      "id": 7,
+      "name": "Home Decor",
+      "slug": "home-decor"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.4,
+    "stock": 52,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 97,
+    "title": "Blender Mixer Grinder",
+    "price": 2799,
+    "description": "750W blender with multiple jars for grinding, blending, and juicing.",
+    "category": {
+      "id": 8,
+      "name": "Kitchen & Dining",
+      "slug": "kitchen-dining"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.5,
+    "stock": 59,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 98,
+    "title": "Skipping Rope Adjustable",
+    "price": 299,
+    "description": "Adjustable speed skipping rope with foam grip handles.",
+    "category": {
+      "id": 9,
+      "name": "Sports & Fitness",
+      "slug": "sports-fitness"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=640&h=640&fit=crop"
+    ],
+    "rating": 4.6,
+    "stock": 66,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  },
+  {
+    "id": 99,
+    "title": "Women's Wedge Heels",
+    "price": 1999,
+    "description": "Comfortable wedge heels with cushioned footbed for all-day wear.",
+    "category": {
+      "id": 10,
+      "name": "Footwear",
+      "slug": "footwear"
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1605408499391-6368c628ef42?w=640&h=640&fit=crop"
+    ],
+    "rating": 3.8,
+    "stock": 73,
+    "creationAt": "2026-06-05T08:00:00.000Z",
+    "updatedAt": "2026-06-05T08:00:00.000Z"
+  }
+]
